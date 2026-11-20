@@ -1,0 +1,4 @@
+interface:
+  display_name: "SD-80"
+  short_description: "Compose, play and pick sounds on the Roland SD-80"
+  default_prompt: "Use $sd80 to check the SD-80, pick tones for a jazz trio and play an 8-bar idea."

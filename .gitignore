@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data written by the server
+data/songs/
+data/user_tone_notes.json
+data/server.log
+data/ins_validation.json
+
+# Third-party source files used to (re)build data/instruments.json.
+# They are not part of this repository - obtain them yourself (see README).
+SD80_INSTLIST/
+cw_ins/
+roland sd-90.txt
+drivers/
+
+# Local settings
+.claude/launch.json
+.claude/settings.local.json
+.claude/skills/sd80/scripts/config.json
+*.zip

@@ -1,0 +1,22 @@
+{"song": {
+  "name": "SD-80 jazz trio demo",
+  "bpm": 132,
+  "swing": 0.66,
+  "humanize": 0.25,
+  "tracks": [
+    {"name": "piano", "channel": 1, "instrument_id": "sol-001-00", "volume": 96, "reverb": 40},
+    {"name": "bass", "channel": 2, "instrument_id": "sol-033-00", "volume": 100, "reverb": 15, "velocity": 100},
+    {"name": "drums", "channel": 10, "instrument_id": "dsol-033-00", "volume": 92, "reverb": 35}
+  ],
+  "sections": {
+    "A": {"bars": 8, "parts": {
+      "piano": [
+        "R:0.5 A4:0.5@92 C5:1@100 E5:1@104 D5:1@96 | B4:1.5@100 G4:0.5@84 F4:1@92 D4:1@88 | E4:2@96 R:0.5 G4:0.5@86 B4:1@98 | C#5:1.5@104 A4:0.5@86 G4:1@92 E4:1@88 | F4:1@92 A4:1@96 C5:1@100 E5:1@106 | D5:1.5@102 B4:0.5@86 A4:1@92 F4:1@88 | E4:4@94~ | E4:2 R:2",
+        "F3+A3+C4:1.5@70 F3+A3+C4:2.5@62 | F3+A3+B3:1.5@70 F3+A3+B3:2.5@62 | E3+G3+B3:1.5@70 E3+G3+B3:2.5@62 | G3+C#4+E4:1.5@70 G3+C#4+E4:2.5@62 | F3+A3+C4:1.5@70 F3+A3+C4:2.5@62 | F3+A3+B3:1.5@70 F3+A3+B3:2.5@62 | E3+G3+B3:4@66 | E3+G3+B3+D4:4@58"
+      ],
+      "bass": "D2 F2 A2 C3 | B2 A2 G2 F2 | C2 E2 G2 A2 | A2 G2 E2 C#2 | D2 E2 F2 A2 | G2 F2 E2 D2 | C2 G2 E2 G2 | C2:4",
+      "drums": {"ride": "x.xXx.xX", "phh": "..x...x.", "kick": "o.......", "step": 0.5}
+    }}
+  },
+  "arrangement": ["A"]
+}}
