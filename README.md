@@ -18,7 +18,7 @@ LLM ─┬─ MCP (Streamable HTTP /mcp) ─┐
 
 ## 必要なもの
 
-- Roland SD-80(SD-90 でも同じ音色マップのため動く見込みですが未確認)
+- Roland SD-80(SD-90 でも多分動くと思いますが持ってないので未確認)
 - SD-80 を USB でつないだ PC。動作確認は Windows 11 のみです
   (Windows 10 / 11 では本体を GENERIC モードで使います → [docs/SD80_DRIVER_SETUP.md](docs/SD80_DRIVER_SETUP.md))
 - Python 3.10 以上
