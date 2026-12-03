@@ -1,4 +1,4 @@
-# SD-80 Control API
+# SD-80 api-mcp-skill
 
 Roland **SD-80 (Studio Canvas)** をLLMから演奏・制御するための **MCPサーバー + REST API +
 Claude Skill** です。LLMは音色を「何の楽器か」で検索し、テキスト記法で書いた曲を
